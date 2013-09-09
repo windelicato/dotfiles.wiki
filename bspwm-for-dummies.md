@@ -94,4 +94,7 @@ mkfifo "$PANEL_FIFO"
 exec bspwm -s "$PANEL_FIFO" -p W
 ```
 
-Add the following to your .profile or .zsh
+Add the following to /etc/profile or /etc/zsh/zprofile
+```export PANEL_FIFO=/tmp/panel-fifo```
+
+Copy the scripts in `bspwm/example/panel/panel` and `bspwm/example/panel_bar` to some directory.  Add this directory to your $PATH using `export PATH=$PATH:/path/to/panel/scripts`.  Make the scripts executable running `chmod +x panel && chmod +x panel_bar`
