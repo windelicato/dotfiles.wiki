@@ -1,0 +1,96 @@
+BSPWM Tutorial
+=============
+
+Welcome to the BSPWM tutorial. This will hopefully get you all set up and running in bspwm in no time.
+
+
+First you'll want to cd into any folder of your choice and run the following commands:
+
+```
+git clone https://github.com/baskerville/bspwm.git
+git clone https://github.com/baskerville/sxhkd.git
+git clone https://github.com/baskerville/sutils.git
+git clone https://github.com/baskerville/xtitle.git
+```
+
+This will clone the repositories needed to install bspwm.
+
+Install any dependencies you may be missing  (there might be more then needed on this list as I didn't explicitly check 
+
+On Debian-based distros:
+```
+sudo apt-get install xcb xcb-util libxcb-util0-dev libxcb-emwh-dev libxcb-randr0-dev libxcb-icccm4-dev libxcb-keysyms1-dev
+```
+
+
+On Arch-based distros:
+```
+sudo pacman -S libxcb xcb-util xcb-util-keysyms xcb-util-wm
+```
+
+You'll also need make and gcc
+On Debian-based distros:
+```
+sudo apt-get instal gcc make
+```
+
+On Arch-based distros:
+```
+sudo pacman -S gcc make
+```
+
+
+cd into bspwm, and run the following command:
+
+```
+sudo make
+sudo make install
+```
+
+If the make fails, download any missing dependencies (and email me and tell me your distro / missing packages so i can update this guide for everyone)
+
+
+Do the same in the sxhkd, xtitle, and sutils repositories you cloned.
+
+Now the fun begins...
+
+Copy `bspwm/examples/bspwmrc` to `~/.config/bspwm/bspwmrc` and run `chmod +x ~/.config/bspwm/bspwmrc`
+
+Copy `bspwm/examples/sxhkdrc` to `~/.config/sxhkd/sxhkdrc`.  Look at this file and learn the key bindings. Change any bindings you don't like.  For instance, I prefer using alt over super (windows key). Change the line at 75 to match your prefered terminal editor (urxvt or xterm HIGHLY recommended over gnome-terminal, termininator)
+
+Open up `~/.xinitrc` and add the following to the bottom:
+
+```
+sxhkd
+exec bspwm```
+
+Now for the moment of truth. Type startx in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your prefered terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
+
+The following environmental variables may or may not need to be defined:
+
+```
+echo $BSPWM_SOCKET
+echo $XDG_CONFIG_HOME
+```
+
+If either of these do not respond with a value, then go to your .bashrc or .zshrc and add the following lines:
+
+```
+export XDG_CONFIG_HOME="/home/YOURUSERNAME/.config"
+export BSPWM_SOCKET="/tmp/bspwm-socket"
+```
+
+If this still doesn't work, shoot me an email.
+
+
+Adding a panel
+=================
+
+Replace `exec bspwm` in your .xinitrc with the following blob:
+```
+[ -e "$PANEL_FIFO" ] && rm "$PANEL_FIFO"
+mkfifo "$PANEL_FIFO"
+exec bspwm -s "$PANEL_FIFO" -p W
+```
+
+Add the following to your .profile or .zsh
