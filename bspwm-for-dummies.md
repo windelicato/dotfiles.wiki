@@ -9,8 +9,6 @@ First you'll want to cd into any folder of your choice and run the following com
 ```
 git clone https://github.com/baskerville/bspwm.git
 git clone https://github.com/baskerville/sxhkd.git
-git clone https://github.com/baskerville/sutils.git
-git clone https://github.com/baskerville/xtitle.git
 ```
 
 This will clone the repositories needed to install bspwm.
@@ -86,6 +84,13 @@ If this still doesn't work, shoot me an email.
 
 Adding a panel
 =================
+
+Install the tools used in the sample panel by cloning the repositories, and running a `sudo make && sudo make install` in each of the cloned repository directories
+```
+git clone https://github.com/baskerville/sutils.git
+git clone https://github.com/baskerville/xtitle.git
+```
+
 
 Replace `exec bspwm` in your .xinitrc with the following blob:
 ```
