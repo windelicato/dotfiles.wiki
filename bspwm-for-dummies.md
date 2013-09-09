@@ -62,7 +62,8 @@ Open up `~/.xinitrc` and add the following to the bottom:
 
 ```
 sxhkd
-exec bspwm```
+exec bspwm
+```
 
 Now for the moment of truth. Type startx in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your prefered terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
 
