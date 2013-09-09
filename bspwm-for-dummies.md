@@ -98,3 +98,5 @@ Add the following to /etc/profile or /etc/zsh/zprofile
 ```export PANEL_FIFO=/tmp/panel-fifo```
 
 Copy the scripts in `bspwm/example/panel/panel` and `bspwm/example/panel_bar` to some directory.  Add this directory to your $PATH using `export PATH=$PATH:/path/to/panel/scripts`.  Make the scripts executable running `chmod +x panel && chmod +x panel_bar`
+
+You can then add the line `panel` to the end of your bspwmrc.  Run a startx again and there should be a panel.  If you don't see it, its most likely because you set up your PANEL_FIFO variable.  do an `echo $PANEL_FIFO`. If nothing is returned, the variable is not getting set.  Log out and log back in, and make sure you put the export command into your /etc/profile or /etc/zsh/zprofile (bash or zsh)
