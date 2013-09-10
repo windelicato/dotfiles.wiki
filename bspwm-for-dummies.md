@@ -122,6 +122,7 @@ Install the tools used in the sample panel by cloning the repositories, and runn
 ```
 git clone https://github.com/baskerville/sutils.git
 git clone https://github.com/baskerville/xtitle.git
+git clone https://github.com/LemonBoy/bar.git
 ```
 
 ## Configuration ##
@@ -140,4 +141,10 @@ Copy the scripts in `bspwm/example/panel/panel` and `bspwm/example/panel_bar` to
 
 ## Testing and Troubleshooting ##
 
-You can then add the line `panel` to the end of your bspwmrc.  Run a startx again and there should be a panel.  If you don't see it, its most likely because you set up your PANEL_FIFO variable.  do an `echo $PANEL_FIFO`. If nothing is returned, the variable is not getting set.  Log out and log back in, and make sure you put the export command into your /etc/profile or /etc/zsh/zprofile (bash or zsh)
+You can then add the line `panel` to the end of your bspwmrc.  Run a startx again and there should be a panel.  If you don't see it, its most likely because you set up your PANEL_FIFO variable.  do an `echo $PANEL_FIFO`. If nothing is returned, the variable is not getting set.  Log out and log back in, and make sure you put the export command into your /etc/profile or /etc/zsh/zprofile (bash or zsh).
+
+You can also print any errors by adding the following to the end of your exec line in `~/.xinitrc`
+
+`2> ~/.bspwm.log`
+
+This will redirect bspwm's error output to ~/.bspwm.log.  Inspect this file to see if it spits out any errors
