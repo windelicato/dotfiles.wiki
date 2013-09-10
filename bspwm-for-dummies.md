@@ -63,6 +63,23 @@ sxhkd
 exec bspwm
 ```
 
+If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks)) you'll probably want to add an xsession .desktop file.
+
+Make the file /usr/share/xsessions/bspwm.desktop and add the following to it:
+```
+[Desktop Entry]
+Encoding=UTF-8
+Name=BSPWM
+Comment=Binary Space Partitioning Window Manager
+Exec=xinitrc
+Type=XSession
+```
+
+Link your .xinitrc to an executable file in your path
+`ln -s ~/.xinitrc /usr/bin/xintirc`
+
+If you use slim or don't have a login manager, just ignore all of that ^^^^^
+
 Now for the moment of truth. Type startx in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your prefered terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
 
 The following environmental variables may or may not need to be defined:
