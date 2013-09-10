@@ -28,6 +28,7 @@ sudo pacman -S libxcb xcb-util xcb-util-keysyms xcb-util-wm
 ```
 
 You'll also need make and gcc
+
 On Debian-based distros:
 ```
 sudo apt-get instal gcc make
@@ -49,7 +50,7 @@ sudo make install
 If the make fails, download any missing dependencies (and email me and tell me your distro / missing packages so i can update this guide for everyone)
 
 
-Do the same in the sxhkd, xtitle, and sutils repositories you cloned.
+Do the same in the sxhkd repository you cloned.
 
 Now the fun begins...
 
