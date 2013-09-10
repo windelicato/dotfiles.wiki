@@ -1,9 +1,8 @@
-BSPWM Tutorial
-=============
-
 Welcome to the BSPWM tutorial. This will hopefully get you all set up and running in bspwm in no time.
 
 **DISCLAMER: BSPWM is in active development** _That means that syntax might have changed since I wrote this tutorial. For the most up to date syntax, please look at the example files in the repository at http://www.github.com/baskerville/bspwm_
+
+## Dowload source files and dependencies ##
 
 First you'll want to cd into any folder of your choice and run the following commands:
 
@@ -27,7 +26,9 @@ On Arch-based distros:
 sudo pacman -S libxcb xcb-util xcb-util-keysyms xcb-util-wm
 ```
 
-You'll also need make and gcc
+## Installation ##
+
+You'll need make and gcc, but you most likely already have these
 
 On Debian-based distros:
 ```
@@ -52,6 +53,8 @@ If the make fails, download any missing dependencies (and email me and tell me y
 
 Do the same in the sxhkd repository you cloned.
 
+## Configuration ##
+
 Now the fun begins...
 
 Copy `bspwm/examples/bspwmrc` to `~/.config/bspwm/bspwmrc` and run `chmod +x ~/.config/bspwm/bspwmrc`
@@ -64,6 +67,8 @@ Open up `~/.xinitrc` and add the following to the bottom:
 sxhkd
 exec bspwm
 ```
+
+### Additional display manager steps (optional) ###
 
 If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks)) you'll probably want to add an xsession .desktop file.
 
@@ -82,7 +87,11 @@ Link your .xinitrc to an executable file in your path
 
 If you use slim or don't have a login manager, just ignore all of that ^^^^^
 
+## Logging into your new bspwm session ##
+
 Now for the moment of truth. Type startx in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your prefered terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
+
+## Troubleshooting ##
 
 The following environmental variables may or may not need to be defined:
 
@@ -101,8 +110,9 @@ export BSPWM_SOCKET="/tmp/bspwm-socket"
 If this still doesn't work, shoot me an email.
 
 
-Adding a panel
-=================
+# Adding a panel #
+
+## Installation ##
 
 Install the tools used in the sample panel by cloning the repositories, and running a `sudo make && sudo make install` in each of the cloned repository directories
 ```
@@ -110,6 +120,7 @@ git clone https://github.com/baskerville/sutils.git
 git clone https://github.com/baskerville/xtitle.git
 ```
 
+## Configuration ##
 
 Replace `exec bspwm` in your .xinitrc with the following blob:
 ```
@@ -122,5 +133,7 @@ Add the following to /etc/profile or /etc/zsh/zprofile
 ```export PANEL_FIFO=/tmp/panel-fifo```
 
 Copy the scripts in `bspwm/example/panel/panel` and `bspwm/example/panel_bar` to some directory.  Add this directory to your $PATH using `export PATH=$PATH:/path/to/panel/scripts`.  Make the scripts executable running `chmod +x panel && chmod +x panel_bar`
+
+## Testing and Troubleshooting ##
 
 You can then add the line `panel` to the end of your bspwmrc.  Run a startx again and there should be a panel.  If you don't see it, its most likely because you set up your PANEL_FIFO variable.  do an `echo $PANEL_FIFO`. If nothing is returned, the variable is not getting set.  Log out and log back in, and make sure you put the export command into your /etc/profile or /etc/zsh/zprofile (bash or zsh)
