@@ -64,7 +64,7 @@ Copy `bspwm/examples/sxhkdrc` to `~/.config/sxhkd/sxhkdrc`.  Look at this file a
 Open up `~/.xinitrc` and add the following to the bottom:
 
 ```
-sxhkd
+sxhkd &
 exec bspwm
 ```
 
