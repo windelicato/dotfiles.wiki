@@ -3,6 +3,7 @@ BSPWM Tutorial
 
 Welcome to the BSPWM tutorial. This will hopefully get you all set up and running in bspwm in no time.
 
+**DISCLAMER: BSPWM is in active development** That means that syntax might have changed since I wrote this tutorial. For the most up to date syntax, please look at the example files in the repository at http://www.github.com/baskerville/bspwm
 
 First you'll want to cd into any folder of your choice and run the following commands:
 
