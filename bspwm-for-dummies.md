@@ -31,7 +31,7 @@ You'll also need make and gcc
 
 On Debian-based distros:
 ```
-sudo apt-get instal gcc make
+sudo apt-get install gcc make
 ```
 
 On Arch-based distros:
