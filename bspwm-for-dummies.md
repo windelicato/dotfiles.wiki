@@ -68,6 +68,8 @@ sxhkd
 exec bspwm
 ```
 
+Make sure your ~/.xinitrc has executable permissions. If not, `chmod +x ~/.xinitrc`
+
 ### Additional display manager steps (optional) ###
 
 If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks)) you'll probably want to add an xsession .desktop file.
