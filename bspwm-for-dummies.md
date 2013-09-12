@@ -46,7 +46,7 @@ sudo pacman -S gcc make
 cd into bspwm, and run the following command:
 
 ```
-sudo make
+make
 sudo make install
 ```
 
