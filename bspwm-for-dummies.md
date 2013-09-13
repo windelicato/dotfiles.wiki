@@ -87,7 +87,7 @@ Type=XSession
 ```
 
 Link your .xinitrc to an executable file in your path
-`ln -s ~/.xinitrc /usr/bin/xintirc`
+`ln -s ~/.xinitrc /usr/bin/xinitrc`
 
 If you use slim or don't have a login manager, just ignore all of that ^^^^^
 
