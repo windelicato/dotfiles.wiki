@@ -141,7 +141,7 @@ Copy the scripts in `bspwm/examples/panel/panel` and `bspwm/examples/panel/panel
 
 ## Testing and Troubleshooting ##
 
-You can then add the line `panel` to the end of your bspwmrc.  Run a startx again and there should be a panel.  If you don't see it, its most likely because you set up your PANEL_FIFO variable.  do an `echo $PANEL_FIFO`. If nothing is returned, the variable is not getting set.  Log out and log back in, and make sure you put the export command into your /etc/profile or /etc/zsh/zprofile (bash or zsh).
+You can then add the line `panel &` to the end of your bspwmrc.  Run a startx again and there should be a panel.  If you don't see it, its most likely because you set up your PANEL_FIFO variable.  do an `echo $PANEL_FIFO`. If nothing is returned, the variable is not getting set.  Log out and log back in, and make sure you put the export command into your /etc/profile or /etc/zsh/zprofile (bash or zsh).
 
 You can also print any errors by adding the following to the end of your exec line in `~/.xinitrc`
 
