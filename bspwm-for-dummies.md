@@ -104,7 +104,7 @@ echo $BSPWM_SOCKET
 echo $XDG_CONFIG_HOME
 ```
 
-If either of these do not respond with a value, then go to your .bashrc or .zshrc and add the following lines:
+If either of these do not respond with a value, then go to your /etc/profile and add the following lines:
 
 ```
 export XDG_CONFIG_HOME="/home/YOURUSERNAME/.config"
