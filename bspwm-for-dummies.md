@@ -127,14 +127,7 @@ git clone https://github.com/LemonBoy/bar.git
 
 ## Configuration ##
 
-Replace `exec bspwm` in your .xinitrc with the following blob:
-```
-[ -e "$PANEL_FIFO" ] && rm "$PANEL_FIFO"
-mkfifo "$PANEL_FIFO"
-exec bspwm -s "$PANEL_FIFO" -p W
-```
-
-Add the following to /etc/profile or /etc/zsh/zprofile
+Add the following to */etc/profile* or */etc/zsh/zprofile*:
 ```export PANEL_FIFO="/tmp/panel-fifo"```
 
 Copy the scripts in `bspwm/examples/panel/panel` and `bspwm/examples/panel/panel_bar` to some directory.  Add this directory to your $PATH using `export PATH=$PATH:/path/to/panel/scripts`.  Make the scripts executable running `chmod +x panel && chmod +x panel_bar`
