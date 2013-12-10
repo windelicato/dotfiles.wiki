@@ -4,7 +4,7 @@ Welcome to the BSPWM tutorial. This will hopefully get you all set up and runnin
 
 If you run into trouble, you can find me in #unixhub at irc.unixhub.net, username earsplit
 
-## Dowload source files and dependencies ##
+## Download source files and dependencies ##
 
 First you'll want to cd into any folder of your choice and run the following commands:
 
@@ -50,7 +50,7 @@ make
 sudo make install
 ```
 
-If the make fails, download any missing dependencies (and email me and tell me your distro / missing packages so i can update this guide for everyone)
+If the make fails, download any missing dependencies (and email me and tell me your distro / missing packages so I can update this guide for everyone)
 
 
 Do the same in the sxhkd repository you cloned.
@@ -61,7 +61,7 @@ Now the fun begins...
 
 Copy `bspwm/examples/bspwmrc` to `~/.config/bspwm/bspwmrc` and run `chmod +x ~/.config/bspwm/bspwmrc`
 
-Copy `bspwm/examples/sxhkdrc` to `~/.config/sxhkd/sxhkdrc`.  Look at this file and learn the key bindings. Change any bindings you don't like.  For instance, I prefer using alt over super (windows key). Change the line at 75 to match your prefered terminal editor (urxvt or xterm HIGHLY recommended over gnome-terminal, termininator)
+Copy `bspwm/examples/sxhkdrc` to `~/.config/sxhkd/sxhkdrc`.  Look at this file and learn the key bindings. Change any bindings you don't like.  For instance, I prefer using alt over super (windows key). Change the line at 75 to match your preferred terminal editor (urxvt or xterm HIGHLY recommended over gnome-terminal, terminator)
 
 Open up `~/.xinitrc` and add the following to the bottom:
 
@@ -93,7 +93,7 @@ If you use slim or don't have a login manager, just ignore all of that ^^^^^
 
 ## Logging into your new bspwm session ##
 
-Now for the moment of truth. Type startx in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your prefered terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
+Now for the moment of truth. Type startx in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your preferred terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
 
 ## Troubleshooting ##
 
