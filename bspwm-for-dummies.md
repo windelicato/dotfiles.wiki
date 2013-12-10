@@ -118,7 +118,7 @@ If this still doesn't work, shoot me an email.
 
 ## Installation ##
 
-Install the tools used in the sample panel by cloning the repositories, and running a `sudo make && sudo make install` in each of the cloned repository directories
+Install the tools used in the sample panel by cloning the repositories, and running a `make && sudo make install` in each of the cloned repository directories
 ```
 git clone https://github.com/baskerville/sutils.git
 git clone https://github.com/baskerville/xtitle.git
