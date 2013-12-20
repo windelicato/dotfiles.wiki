@@ -82,22 +82,13 @@ Now for the moment of truth. Type startx in your tty.  If all went according to 
 
 ## Troubleshooting ##
 
-The following environmental variables may or may not need to be defined:
+If `echo $XDG_CONFIG_HOME` yields nothing, then add the following to `~/.profile`:
 
 ```
-echo $BSPWM_SOCKET
-echo $XDG_CONFIG_HOME
-```
-
-If either of these do not respond with a value, then go to your /etc/profile and add the following lines:
-
-```
-export XDG_CONFIG_HOME="/home/YOURUSERNAME/.config"
-export BSPWM_SOCKET="/tmp/bspwm-socket"
+export XDG_CONFIG_HOME="$HOME/.config"
 ```
 
 If this still doesn't work, shoot me an email.
-
 
 # Adding a panel #
 
