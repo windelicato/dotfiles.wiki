@@ -78,16 +78,6 @@ If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks))
 
 Now for the moment of truth. Type startx in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your preferred terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
 
-## Troubleshooting ##
-
-If `echo $XDG_CONFIG_HOME` yields nothing, then add the following to `~/.profile`:
-
-```
-export XDG_CONFIG_HOME="$HOME/.config"
-```
-
-If this still doesn't work, shoot me an email.
-
 # Adding a panel #
 
 ## Installation ##
