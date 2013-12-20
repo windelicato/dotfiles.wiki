@@ -74,22 +74,7 @@ Make sure your ~/.xinitrc has executable permissions. If not, `chmod +x ~/.xinit
 
 ### Additional display manager steps (optional) ###
 
-If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks)) you'll probably want to add an xsession .desktop file.
-
-Make the file /usr/share/xsessions/bspwm.desktop and add the following to it:
-```
-[Desktop Entry]
-Encoding=UTF-8
-Name=BSPWM
-Comment=Binary Space Partitioning Window Manager
-Exec=xinitrc
-Type=XSession
-```
-
-Link your .xinitrc to an executable file in your path
-`ln -s ~/.xinitrc /usr/bin/xinitrc`
-
-If you use slim or don't have a login manager, just ignore all of that ^^^^^
+If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks)) you'll probably want to copy the files provided in `contrib/lightdm` to their standard locations.
 
 ## Logging into your new bspwm session ##
 
