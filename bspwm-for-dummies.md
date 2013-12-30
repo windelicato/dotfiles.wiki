@@ -76,7 +76,7 @@ If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks))
 
 ## Logging into your new bspwm session ##
 
-Now for the moment of truth. Type startx in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your preferred terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
+Now for the moment of truth. Type `startx` in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your preferred terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
 
 # Adding a panel #
 
@@ -98,4 +98,4 @@ Copy the scripts in `bspwm/examples/panel/panel` and `bspwm/examples/panel/panel
 
 ## Testing and Troubleshooting ##
 
-You can then add the line `panel &` to the end of your bspwmrc.  Run a startx again and there should be a panel. If you don't see it, its most likely because you set up your *PANEL_FIFO* variable. If `echo $PANEL_FIFO` yields nothing, the variable is not getting set. Log out and log back in.
+You can then add the line `panel &` to the end of your bspwmrc.  Run a `startx` again and there should be a panel. If you don't see it, its most likely because you set up your *PANEL_FIFO* variable. If `echo $PANEL_FIFO` yields nothing, the variable is not getting set. Log out and log back in.
