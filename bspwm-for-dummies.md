@@ -99,3 +99,22 @@ Copy the scripts in `bspwm/examples/panel/panel` and `bspwm/examples/panel/panel
 ## Testing and Troubleshooting ##
 
 You can then add the line `panel &` to the end of your bspwmrc.  Run a `startx` again and there should be a panel. If you don't see it, its most likely because you set up your *PANEL_FIFO* variable. If `echo $PANEL_FIFO` yields nothing, the variable is not getting set. Log out and log back in.
+
+### Help! I get a blank screen and my keybindings don't work! ###
+
+There are a few ways to debug this. First, a blank screen is good. That means bspwm is running.
+
+I would confirm that you're xinitrc looks something like
+```
+sxhkd &
+exec bspwm
+```
+The ampersand is important. Next, try spawning a terminal in your xinitrc to see if its getting positioned properly. It should appear somewhat "centered" on the screen. To do this, use this .xinitrc:
+```
+sxhkd &
+urxvt &
+exec bspwm
+```
+If nothing shows up, that means you probably forgot to install urxvt. If it shows up but isn't centered or taking up most of your screen, that means BSPWM isn't getting started properly. Make sure that you've `chmod +x ~/.config/bspwm/bspwmrc`.
+
+Next, type pidof sxhkd in that terminal you spawned. It should return a number. If it doesn't, that means sxhd isn't running. Try to be explicit and run `sxhkd -c ~/.config/sxhkd/sxhkdrc`. You could also try changing the Super key to something like Alt in your sxhkdrc and see if that helps.  Another common problem is copying the text from the example files instead of physically copying the file over. Copying / pasting code usually leads to indentation issues which sxhkd can be sensative to.
