@@ -1,6 +1,6 @@
 Welcome to the BSPWM tutorial. This will hopefully get you all set up and running in bspwm in no time.
 
-**DISCLAMER: BSPWM is in active development** _That means that syntax might have changed since I wrote this tutorial. For the most up to date syntax, please look at the example files in the repository at http://www.github.com/baskerville/bspwm_
+**DISCLAMER: BSPWM is in active development** _That means that syntax might have changed since I wrote this tutorial. For the most up-to-date syntax, please look at the example files in the repository at http://www.github.com/baskerville/bspwm_
 
 If you run into trouble, you can find me in #unixhub at irc.unixhub.net, username earsplit
 
