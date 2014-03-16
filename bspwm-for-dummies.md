@@ -4,6 +4,7 @@ Welcome to the BSPWM tutorial. This will hopefully get you all set up and runnin
 
 _A Debian based guide is here: http://crunchbang.org/forums/viewtopic.php?id=33034_
 
+
 If you run into trouble, you can find me in #unixhub at irc.unixhub.net, username earsplit
 
 ## Download source files and dependencies ##
