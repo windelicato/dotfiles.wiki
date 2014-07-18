@@ -25,6 +25,10 @@ sudo apt-get install xcb libxcb-util0-dev libxcb-ewmh-dev libxcb-randr0-dev libx
 
 _NOTE : **libxcb-ewmh-dev** may be named **libxcb-ewmh1-dev** on your system_
 
+NOTE: 
+The package libxcb-ewmh1-dev which is available on ubuntu 12.04.4 repositories seems to be causing a segmentation fault. https://github.com/baskerville/bspwm/issues/131#issuecomment-49274429
+
+The workaround is to install libxcb-ewmh-dev from 14.04 repositories.
 
 On Arch-based distros:
 ```
