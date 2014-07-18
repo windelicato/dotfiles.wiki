@@ -79,7 +79,7 @@ exec bspwm
 
 ### Additional display manager steps (optional) ###
 
-If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks)) you'll probably want to copy the files provided in `contrib/lightdm` to their standard locations.
+If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks)) you'll probably want to copy the files provided in `contrib/lightdm` to their standard locations ie copy bspwm-session to /usr/bin/ and bspwm.desktop to /usr/share/xsessions/
 
 ## Logging into your new bspwm session ##
 
