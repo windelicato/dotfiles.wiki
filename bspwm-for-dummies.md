@@ -68,7 +68,7 @@ Now the fun begins...
 
 Copy `bspwm/examples/bspwmrc` to `~/.config/bspwm/bspwmrc` and run `chmod +x ~/.config/bspwm/bspwmrc`
 
-Copy `bspwm/examples/sxhkdrc` to `~/.config/sxhkd/sxhkdrc`.  Look at this file and learn the key bindings. Change any bindings you don't like.  For instance, I prefer using alt over super (windows key). Change the line at 75 to match your preferred terminal editor (urxvt or xterm HIGHLY recommended over gnome-terminal, terminator)
+Copy `bspwm/examples/sxhkdrc` to `~/.config/sxhkd/sxhkdrc`.  Look at this file and learn the key bindings. Change any bindings you don't like.  For instance, I prefer using alt over super (windows key). Change the line at 84 to match your preferred terminal editor (urxvt or xterm HIGHLY recommended over gnome-terminal, terminator)
 
 Open up `~/.xinitrc` and add the following to the bottom:
 
