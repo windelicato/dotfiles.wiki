@@ -35,6 +35,11 @@ On Arch-based distros:
 sudo pacman -S libxcb xcb-util xcb-util-keysyms xcb-util-wm
 ```
 
+On Fedora 22:
+```
+sudo dnf install xcb-util-devel xcb-util-keysyms-devel xcb-util-wm-devel alsa-lib-devel dmenu rxvt-unicode terminus-fonts
+```
+
 ## Installation ##
 
 You'll need make and gcc, but you most likely already have these
@@ -49,6 +54,10 @@ On Arch-based distros:
 sudo pacman -S gcc make
 ```
 
+On Fedora 22:
+```
+sudo dnf groupinstall "Development Tools"
+```
 
 cd into bspwm, and run the following command:
 
@@ -81,9 +90,19 @@ exec bspwm
 
 If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks)) you'll probably want to copy the files provided in `contrib/lightdm` to their standard locations ie copy bspwm-session to /usr/bin/ and bspwm.desktop to /usr/share/xsessions/
 
+On Fedora 22:
+```
+sudo cp contrib/freedesktop/bspwm-session /usr/bin
+sudo cp contrib/freedesktop/bspwm.desktop /usr/share/xsessions/
+```
+For Fedora 22, you'll now need to restart your display manager or simply reboot your machine.
+
 ## Logging into your new bspwm session ##
 
 Now for the moment of truth. Type `startx` in your tty.  If all went according to plan, you should be presented with a blank screen.  That's good.  Open up your preferred terminal using whatever key combination / terminal name you chose in your .config/sxhkdrc. If nothing happens, start trouble shooting.
+
+For Fedora 22:
+When you log back on, click the "gear" icon and select 'bspwm'
 
 # Adding a panel #
 
@@ -98,7 +117,7 @@ git clone https://github.com/LemonBoy/bar.git
 
 ## Configuration ##
 
-Add the following to */etc/profile* or */etc/zsh/zprofile*:
+Add the following to */etc/profile* or */etc/zsh/zprofile* (/etc/zprofile on Fedora 22):
 ```export PANEL_FIFO="/tmp/panel-fifo"```
 
 Copy the scripts in `bspwm/examples/panel/panel` and `bspwm/examples/panel/panel_bar` to some directory.  Add this directory to your $PATH using `export PATH=$PATH:/path/to/panel/scripts`.  Make the scripts executable running `chmod +x panel && chmod +x panel_bar`
