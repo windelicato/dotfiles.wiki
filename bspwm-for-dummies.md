@@ -3,7 +3,7 @@ Welcome to the BSPWM tutorial. This will hopefully get you all set up and runnin
 **DISCLAIMER: BSPWM is in active development** _That means that syntax might have changed since I wrote this tutorial. For the most up-to-date syntax, please look at the example files in the repository at http://www.github.com/baskerville/bspwm_
 
 
-If you run into trouble, you can help in #bspwm at irc.freenode.net
+If you run into trouble, you can get help in #bspwm at irc.freenode.net
 
 ## Download source files and dependencies ##
 
@@ -16,7 +16,7 @@ git clone https://github.com/baskerville/sxhkd.git
 
 This will clone the repositories needed to install bspwm.
 
-Install any dependencies you may be missing  (there might be more then needed on this list as I didn't explicitly check 
+Install any dependencies you may be missing  (there might be more than needed on this list as I didn't explicitly check).
 
 On Debian-based distros:
 ```
