@@ -9,7 +9,7 @@ If you run into trouble, you can get help in #bspwm at irc.freenode.net
 
 First you'll want to cd into any folder of your choice and run the following commands:
 
-```
+```bash
 git clone https://github.com/baskerville/bspwm.git
 git clone https://github.com/baskerville/sxhkd.git
 ```
@@ -19,7 +19,7 @@ This will clone the repositories needed to install bspwm.
 Install any dependencies you may be missing  (there might be more than needed on this list as I didn't explicitly check).
 
 On Debian-based distros:
-```
+```bash
 sudo apt-get install xcb libxcb-util0-dev libxcb-ewmh-dev libxcb-randr0-dev libxcb-icccm4-dev libxcb-keysyms1-dev libxcb-xinerama0-dev libasound2-dev
 ```
 
@@ -31,12 +31,12 @@ The package libxcb-ewmh1-dev which is available on ubuntu 12.04.4 repositories s
 The workaround is to install libxcb-ewmh-dev from 14.04 repositories.
 
 On Arch-based distros:
-```
+```bash
 sudo pacman -S libxcb xcb-util xcb-util-keysyms xcb-util-wm
 ```
 
 On Fedora 22:
-```
+```bash
 sudo dnf install xcb-util-devel xcb-util-keysyms-devel xcb-util-wm-devel alsa-lib-devel dmenu rxvt-unicode terminus-fonts
 ```
 
@@ -45,23 +45,23 @@ sudo dnf install xcb-util-devel xcb-util-keysyms-devel xcb-util-wm-devel alsa-li
 You'll need make and gcc, but you most likely already have these
 
 On Debian-based distros:
-```
+```bash
 sudo apt-get install gcc make
 ```
 
 On Arch-based distros:
-```
+```bash
 sudo pacman -S gcc make
 ```
 
 On Fedora 22:
-```
+```bash
 sudo dnf groupinstall "Development Tools"
 ```
 
 cd into bspwm, and run the following command:
 
-```
+```bash
 make
 sudo make install
 ```
@@ -73,6 +73,10 @@ Do the same in the sxhkd repository you cloned.
 
 ## Configuration ##
 
+Use one of the following methods depending on your case.
+
+### Without any Display Manager ###
+
 Now the fun begins...
 
 Copy `bspwm/examples/bspwmrc` to `~/.config/bspwm/bspwmrc` and run `chmod +x ~/.config/bspwm/bspwmrc`
@@ -81,21 +85,23 @@ Copy `bspwm/examples/sxhkdrc` to `~/.config/sxhkd/sxhkdrc`.  Look at this file a
 
 Open up `~/.xinitrc` and add the following to the bottom:
 
-```
-sxhkd &
+```bash
 exec bspwm
 ```
 
-### Additional display manager steps (optional) ###
+### With a Display Manager ###
 
-If you use a display manager (like Lightdm or kdm (this means you Ubuntu folks)) you'll probably want to copy the files provided in `contrib/lightdm` to their standard locations ie copy bspwm-session to /usr/bin/ and bspwm.desktop to /usr/share/xsessions/
+If you use a display manager (like Lightdm, kdm or mdm (this means you Ubuntu folks)) you'll probably want to copy the file provided in `contrib/freedesktop` to its standard locations ie copy `bspwm.desktop` to `/usr/share/xsessions/`. **Attention:** This replaces the loading via the `~/.xinitrc`, don't use both.
 
-On Fedora 22:
-```
-sudo cp contrib/freedesktop/bspwm-session /usr/bin
+On Fedora/Ubuntu/Mint/Others:
+```bash
 sudo cp contrib/freedesktop/bspwm.desktop /usr/share/xsessions/
 ```
-For Fedora 22, you'll now need to restart your display manager or simply reboot your machine.
+You'll now need to restart your display manager or simply reboot your machine.
+
+```bash
+sudo service [lightdm|kdm|mdm] restart
+```
 
 ## Logging into your new bspwm session ##
 
@@ -131,12 +137,12 @@ You can then add the line `panel &` to the end of your bspwmrc.  Run a `startx` 
 There are a few ways to debug this. First, a blank screen is good. That means bspwm is running (usually).
 
 I would confirm that you're xinitrc looks something like
-```
+```bash
 sxhkd &
 exec bspwm
 ```
 The ampersand is important. Next, try spawning a terminal in your xinitrc to see if its getting positioned properly. It should appear somewhat "centered" on the screen. To do this, use this .xinitrc:
-```
+```bash
 sxhkd &
 urxvt &
 exec bspwm
