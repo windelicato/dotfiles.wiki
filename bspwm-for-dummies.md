@@ -136,7 +136,7 @@ You can then add the line `panel &` to the end of your bspwmrc.  Run a `startx` 
 
 There are a few ways to debug this. First, a blank screen is good. That means bspwm is running (usually).
 
-I would confirm that you're xinitrc looks something like
+I would confirm that your xinitrc looks something like
 ```bash
 sxhkd &
 exec bspwm
