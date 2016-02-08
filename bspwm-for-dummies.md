@@ -91,7 +91,7 @@ exec bspwm
 
 ### With a Display Manager ###
 
-If you use a display manager (like Lightdm, kdm or mdm (this means you Ubuntu folks)) you'll probably want to copy the file provided in `contrib/freedesktop` to its standard locations ie copy `bspwm.desktop` to `/usr/share/xsessions/`. **Attention:** This replaces the loading via the `~/.xinitrc`, don't use both.
+If you use a display manager (like Lightdm, kdm, gdm or mdm (this means you Ubuntu folks)) you'll probably want to copy the file provided in `contrib/freedesktop` to its standard locations ie copy `bspwm.desktop` to `/usr/share/xsessions/`. **Attention:** This replaces the loading via the `~/.xinitrc`, don't use both.
 
 On Fedora/Ubuntu/Mint/Others:
 ```bash
@@ -100,7 +100,7 @@ sudo cp contrib/freedesktop/bspwm.desktop /usr/share/xsessions/
 You'll now need to restart your display manager or simply reboot your machine.
 
 ```bash
-sudo service [lightdm|kdm|mdm] restart
+sudo service [lightdm|kdm|gdm|mdm] restart
 ```
 
 ## Logging into your new bspwm session ##
