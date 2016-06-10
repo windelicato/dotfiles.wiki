@@ -116,6 +116,7 @@ When you log back on, click the "gear" icon and select 'bspwm'
 
 Install the tools used in the sample panel by cloning the repositories, and running a `make && sudo make install` in each of the cloned repository directories
 ```
+git clone https://github.com/baskerville/xdo.git
 git clone https://github.com/baskerville/sutils.git
 git clone https://github.com/baskerville/xtitle.git
 git clone https://github.com/LemonBoy/bar.git
