@@ -20,7 +20,7 @@ Install any dependencies you may be missing  (there might be more than needed on
 
 On Debian-based distros:
 ```bash
-sudo apt-get install xcb libxcb-util0-dev libxcb-ewmh-dev libxcb-randr0-dev libxcb-icccm4-dev libxcb-keysyms1-dev libxcb-xinerama0-dev libasound2-dev
+sudo apt-get install xcb libxcb-util0-dev libxcb-ewmh-dev libxcb-randr0-dev libxcb-icccm4-dev libxcb-keysyms1-dev libxcb-xinerama0-dev libasound2-dev libxcb-xtest0-dev
 ```
 
 _NOTE : **libxcb-ewmh-dev** may be named **libxcb-ewmh1-dev** on your system_
