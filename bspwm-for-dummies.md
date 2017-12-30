@@ -131,7 +131,7 @@ Copy the scripts in `bspwm/examples/panel/panel` and `bspwm/examples/panel/panel
 
 ## Testing and Troubleshooting ##
 
-You can then add the line `panel &` to the end of your bspwmrc.  Run a `startx` again and there should be a panel. If you don't see it, its most likely because you set up your *PANEL_FIFO* variable. If `echo $PANEL_FIFO` yields nothing, the variable is not getting set. Log out and log back in.
+You can then add the line `panel &` to the end of your bspwmrc.  Run a `startx` again and there should be a panel. If you don't see it, its most likely because you did not set up your *PANEL_FIFO* variable. If `echo $PANEL_FIFO` yields nothing, the variable is not getting set. Log out and log back in.
 
 ### Help! I get a blank screen and my keybindings don't work! ###
 #### Without any Display Manager
