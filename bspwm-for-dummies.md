@@ -127,7 +127,7 @@ git clone https://github.com/LemonBoy/bar.git
 Add the following to */etc/profile* or */etc/zsh/zprofile* (/etc/zprofile on Fedora 22):
 ```export PANEL_FIFO="/tmp/panel-fifo"```
 
-Copy the scripts in `bspwm/examples/panel/panel` and `bspwm/examples/panel/panel_bar` to some directory.  Add this directory to your $PATH using `export PATH=$PATH:/path/to/panel/scripts`.  Make the scripts executable running `chmod +x panel && chmod +x panel_bar`
+Copy the scripts in `bspwm/examples/panel/panel` and `bspwm/examples/panel/panel_bar` to some directory.  Add this directory to your $PATH using `export PATH=$PATH:/path/to/panel/scripts`.  Make the scripts executable running `chmod +x panel panel_bar`
 
 ## Testing and Troubleshooting ##
 
