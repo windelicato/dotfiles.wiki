@@ -35,7 +35,7 @@ On Arch-based distros:
 sudo pacman -S libxcb xcb-util xcb-util-keysyms xcb-util-wm
 ```
 
-On Fedora 22:
+On Fedora 22 and OpenSUSE Tumbleweed:
 ```bash
 sudo dnf install xcb-util-devel xcb-util-keysyms-devel xcb-util-wm-devel alsa-lib-devel dmenu rxvt-unicode terminus-fonts
 ```
@@ -57,6 +57,11 @@ sudo pacman -S gcc make
 On Fedora 22:
 ```bash
 sudo dnf groupinstall "Development Tools"
+```
+
+On OpenSUSE Tumbleweed:
+```bash
+sudo zypper install gcc make
 ```
 
 cd into bspwm, and run the following command:
@@ -100,7 +105,7 @@ sudo cp contrib/freedesktop/bspwm.desktop /usr/share/xsessions/
 You'll now need to restart your display manager or simply reboot your machine.
 
 ```bash
-sudo service [lightdm|kdm|gdm|mdm] restart
+sudo service [lightdm|kdm|gdm|mdm|sddm] restart
 ```
 
 ## Logging into your new bspwm session ##
