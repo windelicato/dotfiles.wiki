@@ -3,7 +3,7 @@ Welcome to the BSPWM tutorial. This will hopefully get you all set up and runnin
 **DISCLAIMER: BSPWM is in active development** _That means that syntax might have changed since I wrote this tutorial. For the most up-to-date syntax, please look at the example files in the repository at http://www.github.com/baskerville/bspwm_
 
 
-If you run into trouble, you can get help in #bspwm at irc.libera.char
+If you run into trouble, you can get help in #bspwm at irc.libera.chat
 
 ## Download source files and dependencies ##
 
